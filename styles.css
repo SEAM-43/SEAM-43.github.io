@@ -535,38 +535,3 @@ main section {
 
 .grid.three
 
-@media (max-width: 768px) {
-
-    .menu-button {
-        display: block;
-        background: transparent;
-        border: none;
-        color: inherit;
-        font-size: 28px;
-        cursor: pointer;
-        padding: 8px 12px;
-    }
-
-    .nav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-    }
-
-    .nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        gap: 0;
-    }
-
-    .nav-links.open {
-        display: flex;
-    }
-
-    .nav-links a {
-        display: block;
-        padding: 12px 0;
-    }
-}
